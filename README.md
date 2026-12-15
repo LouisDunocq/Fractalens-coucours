@@ -1,3 +1,4 @@
+
 # FractaLens — Concours d'images fractales
 
 Site web de concours d'images fractales : les participants déposent leurs fractales (Julia, Mandelbrot ou libres),
@@ -99,7 +100,7 @@ Créés par `php artisan db:seed`. Le mot de passe est `password` pour tous (à 
 
 ## Équipe
 
-- DELEAU Tom
-- DUNOCQ Louis
-- Halipré Hugo
-- NYS Eva
+- Deleau Tom : https://github.com/tdeleau335-blip
+- Dunocq Louis : https://github.com/LouisDunocq
+- Halipré Hugo : https://github.com/hugo-halipre
+- Nys Eva : https://github.com/eva-nys

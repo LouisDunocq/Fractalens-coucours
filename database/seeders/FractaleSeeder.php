@@ -41,8 +41,8 @@ class FractaleSeeder extends Seeder
             'width' => 800,
             'auteur' => $bob->name,
             'date_creation' => now()->toDateString(),
-            'chemin_thubnail' => 'fractales/julia1.png',
-            'chemin_grand' => 'fractales/julia1.png',
+            'chemin_thubnail' => 'fractales/mandelbrot1.png',
+            'chemin_grand' => 'fractales/mandelbrot1.png',
         ]);
 
         $charlie->fractales()->create([
@@ -54,8 +54,8 @@ class FractaleSeeder extends Seeder
             'width' => 800,
             'auteur' => $charlie->name,
             'date_creation' => now()->toDateString(),
-            'chemin_thubnail' => 'fractales/julia1.png',
-            'chemin_grand' => 'fractales/julia1.png',
+            'chemin_thubnail' => 'fractales/libre1.png',
+            'chemin_grand' => 'fractales/libre1.png',
         ]);
     }
 }
