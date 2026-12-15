@@ -1,0 +1,55 @@
+@startuml
+'https://plantuml.com/ie-diagram
+
+hide circle
+skinparam linetype ortho
+
+entity "User" as user {
+  * id : BIGINT <<generated>>
+  --
+  * name : VARCHAR(255)
+  * email : VARCHAR(255) <<unique>>
+  email_verified_at : TIMESTAMP
+  * password : VARCHAR(255)
+  two_factor_secret : TEXT
+  two_factor_recovery_codes : TEXT
+  two_factor_confirmed_at : TIMESTAMP
+  * is_admin : BOOLEAN
+  remember_token : VARCHAR(100)
+  created_at : TIMESTAMP
+  updated_at : TIMESTAMP
+}
+
+entity "Fractale" as fractale {
+  * id : BIGINT <<generated>>
+  --
+  * user_id : BIGINT <<FK>>
+  * titre : VARCHAR(150)
+  * description : TEXT
+  * categorie : VARCHAR(50)
+  * ligne_commande : TEXT
+  * height : INT
+  * width : INT
+  * auteur : VARCHAR(100)
+  * date_creation : DATE
+  * chemin_thubnail : VARCHAR(100)
+  * chemin_grand : VARCHAR(100)
+  created_at : TIMESTAMP
+  updated_at : TIMESTAMP
+}
+
+entity "Avis" as avis {
+  * id : BIGINT <<generated>>
+  --
+  * user_id : BIGINT <<FK>>
+  * fractale_id : BIGINT <<FK>>
+  * valeur : TINYINT UNSIGNED
+  * avis : TEXT
+  created_at : TIMESTAMP
+  updated_at : TIMESTAMP
+}
+
+user ||--o{ fractale
+user ||--o{ avis
+fractale ||--o{ avis
+@enduml
